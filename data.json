@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated_at": "2026-11-28T18:55:22-04:00",
+  "updated_at": "2026-11-28T19:53:54-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -91,11 +91,11 @@
       "id": "la-primera-noche",
       "name": "La Primera Noche",
       "draw_time": "7:00 PM",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "89",
-        "30",
-        "65"
+        "09",
+        "86",
+        "57"
       ],
       "status": "done"
     },
