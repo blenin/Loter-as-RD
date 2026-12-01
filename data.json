@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T12:43:03-04:00",
+  "updated_at": "2026-12-01T13:05:49-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "numbers": [
-        "36",
-        "92",
-        "28"
+        "97",
+        "34",
+        "65"
       ],
       "status": "done"
     },
