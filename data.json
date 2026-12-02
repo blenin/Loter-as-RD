@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T16:27:05-04:00",
+  "updated_at": "2026-12-02T18:07:49-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -79,11 +79,11 @@
       "id": "la-suerte-noche",
       "name": "La Suerte Noche",
       "draw_time": "6:00 PM",
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "numbers": [
-        "02",
-        "70",
-        "34"
+        "77",
+        "17",
+        "23"
       ],
       "status": "done"
     },
