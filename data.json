@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T11:15:30-04:00",
+  "updated_at": "2026-12-02T13:22:20-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "99",
-        "52",
-        "88"
+        "34",
+        "74",
+        "49"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "47",
-        "59",
-        "60"
+        "06",
+        "46",
+        "26"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "80",
-        "63",
-        "61"
+        "41",
+        "87",
+        "24"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "97",
-        "34",
-        "65"
+        "96",
+        "03",
+        "26"
       ],
       "status": "done"
     },
