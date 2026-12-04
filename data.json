@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T18:20:57-04:00",
+  "updated_at": "2026-12-03T20:17:45-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -91,11 +91,11 @@
       "id": "la-primera-noche",
       "name": "La Primera Noche",
       "draw_time": "7:00 PM",
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "numbers": [
-        "30",
-        "40",
-        "78"
+        "34",
+        "04",
+        "39"
       ],
       "status": "done"
     },
@@ -103,11 +103,11 @@
       "id": "loteka",
       "name": "Loteka",
       "draw_time": "7:50 PM",
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "numbers": [
-        "50",
-        "68",
-        "47"
+        "89",
+        "52",
+        "01"
       ],
       "status": "done"
     },
@@ -115,11 +115,11 @@
       "id": "real-noche",
       "name": "Real Noche",
       "draw_time": "8:00 PM",
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "numbers": [
-        "81",
-        "30",
-        "24"
+        "09",
+        "79",
+        "22"
       ],
       "status": "done"
     },
