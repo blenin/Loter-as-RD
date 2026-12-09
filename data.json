@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T04:01:18-04:00",
+  "updated_at": "2026-12-09T06:01:44-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -188,6 +188,23 @@
       "name": "Mega Millions",
       "draw_time": "11:00 PM",
       "draw_days": "Mar · Vie",
+      "date": "2026-12-08",
+      "numbers": [
+        "29",
+        "32",
+        "42",
+        "45",
+        "57"
+      ],
+      "bonus": "15",
+      "multiplier": null,
+      "status": "done"
+    },
+    {
+      "id": "mega-millions",
+      "name": "Mega Millions",
+      "draw_time": "11:00 PM",
+      "draw_days": "Mar · Vie",
       "date": "2026-12-04",
       "numbers": [
         "10",
@@ -197,23 +214,6 @@
         "49"
       ],
       "bonus": "13",
-      "multiplier": null,
-      "status": "done"
-    },
-    {
-      "id": "mega-millions",
-      "name": "Mega Millions",
-      "draw_time": "11:00 PM",
-      "draw_days": "Mar · Vie",
-      "date": "2026-12-01",
-      "numbers": [
-        "11",
-        "26",
-        "29",
-        "31",
-        "52"
-      ],
-      "bonus": "10",
       "multiplier": null,
       "status": "done"
     }
