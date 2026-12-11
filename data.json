@@ -1,17 +1,17 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T11:53:13-04:00",
+  "updated_at": "2026-12-11T12:08:47-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-11",
       "numbers": [
-        "03",
-        "10",
-        "28"
+        "01",
+        "91",
+        "49"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-11",
       "numbers": [
-        "58",
-        "80",
-        "17"
+        "62",
+        "50",
+        "39"
       ],
       "status": "done"
     },
