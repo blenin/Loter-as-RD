@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T13:04:58-04:00",
+  "updated_at": "2026-12-15T14:55:30-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "numbers": [
-        "01",
-        "73",
-        "24"
+        "45",
+        "91",
+        "57"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "numbers": [
-        "73",
-        "12",
-        "38"
+        "52",
+        "97",
+        "30"
       ],
       "status": "done"
     },
