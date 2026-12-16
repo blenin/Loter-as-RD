@@ -1,17 +1,17 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T08:07:32-04:00",
+  "updated_at": "2026-12-16T18:59:12-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "12",
-        "88",
-        "13"
+        "61",
+        "69",
+        "05"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "89",
-        "84",
-        "46"
+        "51",
+        "28",
+        "27"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "84",
-        "65",
-        "81"
+        "23",
+        "93",
+        "14"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "06",
-        "12",
-        "16"
+        "21",
+        "42",
+        "72"
       ],
       "status": "done"
     },
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "45",
-        "91",
-        "57"
+        "93",
+        "18",
+        "58"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "numbers": [
-        "52",
-        "97",
-        "30"
+        "96",
+        "31",
+        "04"
       ],
       "status": "done"
     },
@@ -79,11 +79,11 @@
       "id": "la-suerte-noche",
       "name": "La Suerte Noche",
       "draw_time": "6:00 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-16",
       "numbers": [
-        "15",
-        "92",
-        "42"
+        "35",
+        "08",
+        "69"
       ],
       "status": "done"
     },
