@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T19:31:54-04:00",
+  "updated_at": "2026-12-16T20:31:10-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -103,11 +103,11 @@
       "id": "loteka",
       "name": "Loteka",
       "draw_time": "7:50 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-16",
       "numbers": [
-        "50",
-        "72",
-        "85"
+        "98",
+        "61",
+        "68"
       ],
       "status": "done"
     },
@@ -115,11 +115,11 @@
       "id": "real-noche",
       "name": "Real Noche",
       "draw_time": "8:00 PM",
-      "date": "2026-12-08",
+      "date": "2026-12-16",
       "numbers": [
-        "78",
-        "61",
-        "65"
+        "69",
+        "90",
+        "94"
       ],
       "status": "done"
     },
