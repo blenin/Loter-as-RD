@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T02:19:04-04:00",
+  "updated_at": "2026-12-18T16:27:05-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "67",
-        "53",
-        "37"
+        "99",
+        "09",
+        "08"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "08",
-        "81",
-        "70"
+        "20",
+        "73",
+        "61"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "49",
-        "88",
-        "00"
+        "60",
+        "53",
+        "89"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "87",
-        "40",
-        "12"
+        "60",
+        "59",
+        "20"
       ],
       "status": "done"
     },
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "58",
-        "54",
-        "09"
+        "19",
+        "30",
+        "13"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "11",
-        "53",
-        "94"
+        "07",
+        "30",
+        "99"
       ],
       "status": "done"
     },
