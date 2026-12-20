@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T15:55:22-04:00",
+  "updated_at": "2026-12-20T16:14:27-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -127,11 +127,11 @@
       "id": "leidsa",
       "name": "Leidsa",
       "draw_time": "8:50 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "20",
-        "65",
-        "46"
+        "93",
+        "32",
+        "22"
       ],
       "status": "done"
     },
