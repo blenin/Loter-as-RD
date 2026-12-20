@@ -1,17 +1,17 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T01:56:29-04:00",
+  "updated_at": "2026-12-20T15:55:22-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "33",
-        "47",
-        "85"
+        "29",
+        "97",
+        "36"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "22",
-        "40",
-        "95"
+        "70",
+        "97",
+        "99"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "78",
-        "18",
-        "93"
+        "98",
+        "16",
+        "36"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "38",
-        "98",
-        "08"
+        "62",
+        "39",
+        "67"
       ],
       "status": "done"
     },
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "97",
-        "53",
-        "10"
+        "81",
+        "78",
+        "93"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "66",
-        "93",
-        "10"
+        "80",
+        "64",
+        "84"
       ],
       "status": "done"
     },
@@ -154,6 +154,23 @@
       "name": "Powerball",
       "draw_time": "10:59 PM",
       "draw_days": "Lun · Mié · Sáb",
+      "date": "2026-12-19",
+      "numbers": [
+        "06",
+        "50",
+        "54",
+        "58",
+        "66"
+      ],
+      "bonus": "25",
+      "multiplier": "2",
+      "status": "done"
+    },
+    {
+      "id": "powerball",
+      "name": "Powerball",
+      "draw_time": "10:59 PM",
+      "draw_days": "Lun · Mié · Sáb",
       "date": "2026-12-16",
       "numbers": [
         "01",
@@ -163,23 +180,6 @@
         "67"
       ],
       "bonus": "16",
-      "multiplier": "2",
-      "status": "done"
-    },
-    {
-      "id": "powerball",
-      "name": "Powerball",
-      "draw_time": "10:59 PM",
-      "draw_days": "Lun · Mié · Sáb",
-      "date": "2026-12-14",
-      "numbers": [
-        "01",
-        "02",
-        "49",
-        "55",
-        "56"
-      ],
-      "bonus": "11",
       "multiplier": "2",
       "status": "done"
     },
