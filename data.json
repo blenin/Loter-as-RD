@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T19:24:45-04:00",
+  "updated_at": "2026-12-23T22:23:24-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -103,11 +103,11 @@
       "id": "loteka",
       "name": "Loteka",
       "draw_time": "7:50 PM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "09",
-        "16",
-        "02"
+        "69",
+        "17",
+        "17"
       ],
       "status": "done"
     },
@@ -115,11 +115,11 @@
       "id": "real-noche",
       "name": "Real Noche",
       "draw_time": "8:00 PM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "08",
-        "95",
-        "83"
+        "01",
+        "15",
+        "45"
       ],
       "status": "done"
     },
@@ -127,11 +127,11 @@
       "id": "leidsa",
       "name": "Leidsa",
       "draw_time": "8:50 PM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "40",
-        "70",
-        "53"
+        "65",
+        "87",
+        "07"
       ],
       "status": "done"
     },
@@ -139,11 +139,11 @@
       "id": "nacional-noche",
       "name": "Nacional Noche",
       "draw_time": "9:00 PM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "46",
-        "37",
-        "16"
+        "70",
+        "73",
+        "50"
       ],
       "status": "done"
     }
