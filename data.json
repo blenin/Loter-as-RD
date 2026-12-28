@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T17:34:02-04:00",
+  "updated_at": "2026-12-27T20:05:08-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -91,11 +91,11 @@
       "id": "la-primera-noche",
       "name": "La Primera Noche",
       "draw_time": "7:00 PM",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "88",
-        "96",
-        "27"
+        "09",
+        "72",
+        "12"
       ],
       "status": "done"
     },
@@ -115,11 +115,11 @@
       "id": "real-noche",
       "name": "Real Noche",
       "draw_time": "8:00 PM",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "64",
-        "07",
-        "54"
+        "63",
+        "29",
+        "45"
       ],
       "status": "done"
     },
@@ -139,11 +139,11 @@
       "id": "nacional-noche",
       "name": "Nacional Noche",
       "draw_time": "9:00 PM",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "02",
-        "87",
-        "24"
+        "66",
+        "35",
+        "73"
       ],
       "status": "done"
     }
