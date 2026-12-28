@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T20:05:08-04:00",
+  "updated_at": "2026-12-27T22:00:18-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -79,11 +79,11 @@
       "id": "la-suerte-noche",
       "name": "La Suerte Noche",
       "draw_time": "6:00 PM",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "67",
+        "55",
         "19",
-        "08"
+        "12"
       ],
       "status": "done"
     },
@@ -103,11 +103,11 @@
       "id": "loteka",
       "name": "Loteka",
       "draw_time": "7:50 PM",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "90",
-        "22",
-        "47"
+        "52",
+        "02",
+        "40"
       ],
       "status": "done"
     },
