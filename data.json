@@ -1,17 +1,17 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T03:48:57-04:00",
+  "updated_at": "2026-12-28T20:35:00-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "38",
-        "32",
-        "01"
+        "80",
+        "47",
+        "61"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "40",
-        "63",
-        "78"
+        "88",
+        "10",
+        "08"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "17",
-        "06",
-        "76"
+        "93",
+        "61",
+        "81"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "13",
-        "07",
-        "84"
+        "97",
+        "76",
+        "26"
       ],
       "status": "done"
     },
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "21",
-        "33",
-        "34"
+        "93",
+        "78",
+        "29"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "11",
-        "76",
-        "39"
+        "54",
+        "31",
+        "17"
       ],
       "status": "done"
     },
@@ -79,11 +79,11 @@
       "id": "la-suerte-noche",
       "name": "La Suerte Noche",
       "draw_time": "6:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "55",
-        "19",
-        "12"
+        "57",
+        "72",
+        "45"
       ],
       "status": "done"
     },
@@ -91,11 +91,11 @@
       "id": "la-primera-noche",
       "name": "La Primera Noche",
       "draw_time": "7:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "09",
-        "72",
-        "12"
+        "42",
+        "20",
+        "08"
       ],
       "status": "done"
     },
@@ -103,10 +103,10 @@
       "id": "loteka",
       "name": "Loteka",
       "draw_time": "7:50 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "52",
-        "02",
+        "96",
+        "16",
         "40"
       ],
       "status": "done"
@@ -115,11 +115,11 @@
       "id": "real-noche",
       "name": "Real Noche",
       "draw_time": "8:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "63",
-        "29",
-        "45"
+        "59",
+        "25",
+        "37"
       ],
       "status": "done"
     },
