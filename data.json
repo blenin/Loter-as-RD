@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T20:52:08-04:00",
+  "updated_at": "2026-12-28T21:14:01-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
@@ -127,11 +127,11 @@
       "id": "leidsa",
       "name": "Leidsa",
       "draw_time": "8:50 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "83",
-        "28",
-        "34"
+        "92",
+        "60",
+        "14"
       ],
       "status": "done"
     },
@@ -139,11 +139,11 @@
       "id": "nacional-noche",
       "name": "Nacional Noche",
       "draw_time": "9:00 PM",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "66",
-        "35",
-        "73"
+        "10",
+        "87",
+        "11"
       ],
       "status": "done"
     }
