@@ -1,17 +1,17 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T03:41:22-04:00",
+  "updated_at": "2026-12-30T17:57:43-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "22",
-        "41",
-        "08"
+        "47",
+        "80",
+        "14"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "03",
-        "34",
-        "91"
+        "77",
+        "37",
+        "64"
       ],
       "status": "done"
     },
@@ -31,11 +31,11 @@
       "id": "la-suerte",
       "name": "La Suerte",
       "draw_time": "12:30 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "61",
-        "69",
-        "85"
+        "07",
+        "76",
+        "29"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "14",
-        "94",
-        "85"
+        "02",
+        "22",
+        "53"
       ],
       "status": "done"
     },
@@ -55,11 +55,11 @@
       "id": "loteka-tarde",
       "name": "Loteka Tarde",
       "draw_time": "1:30 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "12",
-        "96",
-        "08"
+        "26",
+        "42",
+        "56"
       ],
       "status": "done"
     },
@@ -67,11 +67,11 @@
       "id": "gana-mas",
       "name": "Nacional Gana Más",
       "draw_time": "2:30 PM",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "37",
-        "81",
-        "16"
+        "38",
+        "06",
+        "07"
       ],
       "status": "done"
     },
@@ -188,6 +188,23 @@
       "name": "Mega Millions",
       "draw_time": "11:00 PM",
       "draw_days": "Mar · Vie",
+      "date": "2026-12-29",
+      "numbers": [
+        "02",
+        "08",
+        "28",
+        "52",
+        "55"
+      ],
+      "bonus": "05",
+      "multiplier": null,
+      "status": "done"
+    },
+    {
+      "id": "mega-millions",
+      "name": "Mega Millions",
+      "draw_time": "11:00 PM",
+      "draw_days": "Mar · Vie",
       "date": "2026-12-25",
       "numbers": [
         "03",
@@ -197,23 +214,6 @@
         "65"
       ],
       "bonus": "06",
-      "multiplier": null,
-      "status": "done"
-    },
-    {
-      "id": "mega-millions",
-      "name": "Mega Millions",
-      "draw_time": "11:00 PM",
-      "draw_days": "Mar · Vie",
-      "date": "2026-12-22",
-      "numbers": [
-        "13",
-        "17",
-        "20",
-        "32",
-        "50"
-      ],
-      "bonus": "20",
       "multiplier": null,
       "status": "done"
     }
