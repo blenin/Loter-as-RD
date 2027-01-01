@@ -1,17 +1,17 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T03:55:26-04:00",
+  "updated_at": "2027-01-01T19:35:29-04:00",
   "source": "https://enloteria.com/resultados-loterias-hoy",
   "results": [
     {
       "id": "la-primera",
       "name": "La Primera",
       "draw_time": "12:00 PM",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "74",
-        "57",
-        "61"
+        "15",
+        "33",
+        "44"
       ],
       "status": "done"
     },
@@ -19,11 +19,11 @@
       "id": "lotedom",
       "name": "LoteDom",
       "draw_time": "12:00 PM",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "44",
-        "80",
-        "86"
+        "55",
+        "84",
+        "48"
       ],
       "status": "done"
     },
@@ -43,11 +43,11 @@
       "id": "real",
       "name": "Real",
       "draw_time": "12:55 PM",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "81",
-        "29",
-        "31"
+        "07",
+        "54",
+        "75"
       ],
       "status": "done"
     },
